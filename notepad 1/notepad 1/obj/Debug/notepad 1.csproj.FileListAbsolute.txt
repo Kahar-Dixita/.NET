@@ -1,0 +1,9 @@
+F:\.NET\notepad 1\notepad 1\bin\Debug\notepad 1.exe.config
+F:\.NET\notepad 1\notepad 1\bin\Debug\notepad 1.exe
+F:\.NET\notepad 1\notepad 1\bin\Debug\notepad 1.pdb
+F:\.NET\notepad 1\notepad 1\obj\Debug\notepad 1.csprojResolveAssemblyReference.cache
+F:\.NET\notepad 1\notepad 1\obj\Debug\notepad_1.Form1.resources
+F:\.NET\notepad 1\notepad 1\obj\Debug\notepad_1.Properties.Resources.resources
+F:\.NET\notepad 1\notepad 1\obj\Debug\notepad 1.csproj.GenerateResource.Cache
+F:\.NET\notepad 1\notepad 1\obj\Debug\notepad 1.exe
+F:\.NET\notepad 1\notepad 1\obj\Debug\notepad 1.pdb

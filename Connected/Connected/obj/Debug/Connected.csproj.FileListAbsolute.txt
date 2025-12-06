@@ -1,0 +1,9 @@
+F:\.NET\Connected\Connected\bin\Debug\Connected.exe.config
+F:\.NET\Connected\Connected\bin\Debug\Connected.exe
+F:\.NET\Connected\Connected\bin\Debug\Connected.pdb
+F:\.NET\Connected\Connected\obj\Debug\Connected.csprojResolveAssemblyReference.cache
+F:\.NET\Connected\Connected\obj\Debug\Connected.Form1.resources
+F:\.NET\Connected\Connected\obj\Debug\Connected.Properties.Resources.resources
+F:\.NET\Connected\Connected\obj\Debug\Connected.csproj.GenerateResource.Cache
+F:\.NET\Connected\Connected\obj\Debug\Connected.exe
+F:\.NET\Connected\Connected\obj\Debug\Connected.pdb

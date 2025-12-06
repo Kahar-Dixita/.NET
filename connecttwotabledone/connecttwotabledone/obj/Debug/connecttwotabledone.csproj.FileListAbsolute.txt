@@ -1,0 +1,9 @@
+F:\.NET\connecttwotabledone\connecttwotabledone\bin\Debug\connecttwotabledone.exe.config
+F:\.NET\connecttwotabledone\connecttwotabledone\bin\Debug\connecttwotabledone.exe
+F:\.NET\connecttwotabledone\connecttwotabledone\bin\Debug\connecttwotabledone.pdb
+F:\.NET\connecttwotabledone\connecttwotabledone\obj\Debug\connecttwotabledone.Form1.resources
+F:\.NET\connecttwotabledone\connecttwotabledone\obj\Debug\connecttwotabledone.Properties.Resources.resources
+F:\.NET\connecttwotabledone\connecttwotabledone\obj\Debug\connecttwotabledone.csproj.GenerateResource.Cache
+F:\.NET\connecttwotabledone\connecttwotabledone\obj\Debug\connecttwotabledone.exe
+F:\.NET\connecttwotabledone\connecttwotabledone\obj\Debug\connecttwotabledone.pdb
+F:\.NET\connecttwotabledone\connecttwotabledone\obj\Debug\connecttwotabledone.csprojResolveAssemblyReference.cache
